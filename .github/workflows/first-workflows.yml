@@ -1,0 +1,22 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Welcome Message
+        run: echo "Hello Students! My First CI/CD Pipeline"
+
+      - name: Show Current Date
+        run: date
+
+      - name: Show Working Directory
+        run: pwd
